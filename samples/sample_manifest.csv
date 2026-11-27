@@ -1,0 +1,11 @@
+sample_id,filename,expected_test_scenario
+1,001_52--Photographers_52_Photographers_photographertakingphoto_52_113.jpg,Public scene
+2,002_13--Interview_13_Interview_Interview_On_Location_13_849.jpg,Interview and close faces
+3,006_20--Family_Group_20_Family_Group_Family_Group_20_374.jpg,Multiple faces
+4,007_2--Demonstration_2_Demonstration_Protesters_2_131.jpg,Crowd detection
+5,014_12--Group_12_Group_Team_Organized_Group_12_Group_Team_Organized_Group_12_536.jpg,Group detection
+6,019_13--Interview_13_Interview_Interview_2_People_Visible_13_189.jpg,Two visible people
+7,038_18--Concerts_18_Concerts_Concerts_18_251.jpg,Dense gathering
+8,061_12--Group_12_Group_Large_Group_12_Group_Large_Group_12_86.jpg,Large group
+9,074_9--Press_Conference_9_Press_Conference_Press_Conference_9_278.jpg,Press conference
+10,097_20--Family_Group_20_Family_Group_Family_Group_20_360.jpg,Family group

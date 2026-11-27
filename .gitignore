@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset files (kept locally)
+dataset/downloads/
+dataset/extracted/
+dataset/images/
+dataset/annotations/
+
+# Generated output
+output/
+
+# OS files
+.DS_Store
+Thumbs.db
