@@ -24,3 +24,8 @@ output/
 # OS files
 .DS_Store
 Thumbs.db
+# Day 2 dataset samples
+samples/day2/
+
+# Generated outputs
+outputs/

@@ -1,0 +1,3 @@
+﻿Model,Images Processed,Faces Detected,Average Time (ms),Overall FPS
+BlazeFace Short-Range,20,1,8.58,116.53
+BlazeFace Full-Range,20,19,10.09,99.15
